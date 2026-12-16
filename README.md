@@ -1,53 +1,6 @@
-# Smart Aula
+# Smart Aula — Next.js + Vercel + Android APK
 
-> Biblioteca académica digital para organizar, consultar y compartir documentos educativos.
-
-Smart Aula es una plataforma web desarrollada para facilitar el acceso y la gestión de recursos académicos en formato digital. Permite explorar documentos, leer PDFs directamente desde el navegador, guardar contenido, organizarlo mediante colecciones y publicar nuevos documentos.
-
-El proyecto nació como una propuesta para centralizar materiales académicos que normalmente se encuentran dispersos entre carpetas, dispositivos y diferentes plataformas.
-
----
-
-## Características
-
-### Biblioteca digital
-
-- Exploración de documentos académicos.
-- Búsqueda de documentos.
-- Filtrado por categorías.
-- Visualización de información de cada documento.
-- Lectura de PDFs directamente desde el navegador.
-- Descarga de documentos.
-
-### Cuenta de usuario
-
-- Registro e inicio de sesión.
-- Autenticación mediante correo electrónico.
-- Inicio de sesión con Google.
-- Recuperación de contraseña.
-- Perfil de usuario.
-- Avatar y biografía.
-
-### Organización personal
-
-- Guardar documentos como favoritos.
-- Crear y administrar colecciones.
-- Agregar documentos a colecciones.
-- Continuar la lectura desde el punto donde se dejó.
-- Registro del progreso de lectura.
-
-### Interacción
-
-- Sistema de likes.
-- Comentarios en documentos.
-- Contador de visualizaciones.
-- Contador de descargas.
-
-### Publicación de documentos
-
-Los usuarios autenticados pueden publicar documentos académicos en formato PDF.
-
-Las funciones incluyen:
+Plataforma de biblioteca virtual gratuita para explorar, leer, subir y organizar PDFs educativos desde la web y desde Android (APK) o iOS (PWA).
 
 - Subida de PDFs.
 - Información y descripción del documento.
@@ -56,90 +9,49 @@ Las funciones incluyen:
 - Eliminación de documentos.
 - Control de visibilidad de documentos.
 
-### Administración
+- **Next.js 15 (App Router + TypeScript)**
+- **Supabase** (Auth, PostgreSQL, Storage, RLS)
+- **PDF.js (`pdfjs-dist`)** — Lector PDF local rápido y responsivo con gestos táctiles
+- **Capacitor 7** — Empaquetado como APK de Android conectado a la versión en vivo de Vercel
+- **Vercel** — Hosting web y serverless API (`/api/convert`)
 
-La plataforma cuenta con un módulo de administración para gestionar:
+## Desarrollo local
 
-- Usuarios.
-- Documentos.
-- Categorías.
-- Información general de la plataforma.
+```bash
+npm install
+npm run dev
+```
 
-### PWA
+Abre [http://localhost:3000](http://localhost:3000).
 
-Smart Aula incorpora características de Progressive Web App (PWA), permitiendo una experiencia más cercana a una aplicación instalada.
+## Variables de entorno
 
-Incluye:
+Copia `.env.example` a `.env.local` y configura tus credenciales de Supabase:
 
-- Web App Manifest.
-- Service Worker.
-- Página offline.
-- Iconos para dispositivos.
-- Instalación como aplicación compatible.
+```env
+NEXT_PUBLIC_SUPABASE_URL=https://tu-proyecto.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=tu_anon_key
+```
 
-### Interfaz
+> Recuerda agregar tu dominio de Vercel (`https://tu-app.vercel.app/**`) en **Supabase → Authentication → URL Configuration → Redirect URLs** para que el login con Google y recuperación de contraseña funcionen correctamente.
 
-La plataforma cuenta con una interfaz orientada a facilitar la navegación y lectura, incluyendo:
+## Despliegue en Vercel
 
-- Diseño responsive.
-- Modo oscuro.
-- Categorías visuales.
-- Biblioteca de documentos.
-- Navegación adaptada a diferentes dispositivos.
+```bash
+npx vercel --prod
+```
 
----
+## Generar el APK de Android
 
-## Tecnologías utilizadas
+El proyecto incluye Capacitor configurado en `capacitor.config.ts` apuntando a la URL en producción de Vercel (así cada actualización en Vercel se refleja automáticamente en el APK sin tener que reinstalarlo).
 
-### Frontend
+### Opción 1: Automático en GitHub Actions (recomendado)
+Al hacer push a `main`, el workflow `.github/workflows/build-android-apk.yml` compila el APK automáticamente y lo deja listo para descargar en la pestaña **Actions → Artifacts**.
 
-- HTML5
-- CSS3
-- JavaScript
-- PDF.js
-
-### Backend y servicios
-
-- Supabase
-- PostgreSQL
-- Supabase Authentication
-- Supabase Storage
-
-### Despliegue
-
-- Netlify
-- GitHub Pages para pruebas del frontend
-
-### Herramientas
-
-- Git
-- GitHub
-- Visual Studio Code
-
----
-
-## Arquitectura
-
-Smart Aula utiliza una arquitectura basada en una aplicación web cliente conectada a servicios en la nube.
-
-```text
-                    +---------------------+
-                    |       Usuario       |
-                    +----------+----------+
-                               |
-                               v
-                    +---------------------+
-                    |   Smart Aula Web    |
-                    |     HTML/CSS/JS     |
-                    +----------+----------+
-                               |
-                 +-------------+-------------+
-                 |             |             |
-                 v             v             v
-          +-----------+ +-----------+ +-----------+
-          |   Auth    | | PostgreSQL| |  Storage  |
-          |  Supabase | |  Supabase | |  Supabase |
-          +-----------+ +-----------+ +-----------+
-                               |
-                               v
-                         Documentos PDF
+### Opción 2: Compilación local (requiere Android Studio / Android SDK)
+```bash
+npm run cap:sync
+cd android
+./gradlew assembleDebug
+```
+El APK quedará en `android/app/build/outputs/apk/debug/app-debug.apk`.

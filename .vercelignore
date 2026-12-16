@@ -1,0 +1,9 @@
+android
+capacitor-web
+sql
+tmp
+.github
+.env.local
+.env*.local
+node_modules
+.next

@@ -4,7 +4,14 @@ tmp/
 # Dependencias
 node_modules/
 
-# Variables de entorno y secretos
+# Next.js
+.next/
+out/
+
+# Vercel
+.vercel/
+
+# Variables de entorno locales
 .env
 .env.local
 .env.*.local
@@ -13,9 +20,17 @@ node_modules/
 dist/
 build/
 
+# Android / Capacitor build outputs
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/
+
 # Configuración del editor
 .vscode/
 
 # Archivos del sistema
 .DS_Store
 Thumbs.db
+.vercel
