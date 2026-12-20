@@ -6,7 +6,6 @@ import { useRouter } from 'next/navigation';
 import { Navbar } from '@/components/Navbar';
 import { MobileBottomNav } from '@/components/MobileBottomNav';
 import { PdfGrid } from '@/components/PdfGrid';
-import { useApp } from '@/components/AppProvider';
 import { SmartDB } from '@/lib/supabase';
 import {
   buildCategoryList,
@@ -17,7 +16,6 @@ import {
 
 export default function HomePage() {
   const router = useRouter();
-  const { user } = useApp();
   const [search, setSearch] = useState('');
   const [categories, setCategories] = useState<SmartCategory[]>([]);
   const [activeCategory, setActiveCategory] = useState('all');
@@ -150,17 +148,32 @@ export default function HomePage() {
                     value={search}
                     onChange={(e) => setSearch(e.target.value)}
                   />
-                  <button type="submit" id="hero-search-btn" className="btn btn--primary">
-                    Buscar
+                  <button
+                    type="submit"
+                    id="hero-search-btn"
+                    className="btn btn--primary"
+                    aria-label="Buscar documentos"
+                  >
+                    <svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="11" cy="11" r="7" />
+                      <line x1="16.5" y1="16.5" x2="21" y2="21" />
+                    </svg>
                   </button>
                 </form>
 
                 <div className="hero__actions">
                   <Link href="/dashboard?all=1" className="btn btn--primary btn--lg">
                     Explorar biblioteca
-                  </Link>
-                  <Link href={user ? '/upload' : '/login'} id="hero-auth" className="btn btn--secondary btn--lg">
-                    {user ? 'Subir PDF' : 'Ingresar / Subir'}
                   </Link>
                 </div>
               </div>
@@ -311,9 +324,6 @@ export default function HomePage() {
             </Link>
             <Link href="/categories" className="footer__link">
               Categorías
-            </Link>
-            <Link href="/upload" className="footer__link">
-              Subir PDF
             </Link>
           </nav>
 

@@ -2355,3 +2355,201 @@ html[data-theme="dark"] .pagination__page:hover:not(:disabled):not(.is-active) {
     min-height: 36px;
   }
 }
+
+@media (max-width: 719px) {
+  .has-bottom-nav[data-page="home"] .navbar {
+    position: sticky;
+    background: var(--color-surface);
+    box-shadow: 0 1px 0 var(--color-border-light);
+  }
+
+  .has-bottom-nav[data-page="home"] .navbar__inner {
+    padding: 0 1rem;
+  }
+
+  .has-bottom-nav[data-page="home"] .navbar__actions .btn {
+    min-height: 40px;
+    padding: 0.4rem 0.75rem;
+  }
+
+  .has-bottom-nav[data-page="home"] main > .hero {
+    padding: 1rem 0 0.35rem;
+  }
+
+  .has-bottom-nav[data-page="home"] .hero__grid {
+    display: block;
+  }
+
+  .has-bottom-nav[data-page="home"] .hero__content {
+    align-items: stretch;
+    gap: 0;
+    max-width: none;
+    text-align: left;
+  }
+
+  .has-bottom-nav[data-page="home"] .hero__badge,
+  .has-bottom-nav[data-page="home"] .hero__title,
+  .has-bottom-nav[data-page="home"] .hero__subtitle,
+  .has-bottom-nav[data-page="home"] .hero__actions,
+  .has-bottom-nav[data-page="home"] .hero__visual {
+    display: none;
+  }
+
+  .has-bottom-nav[data-page="home"] .searchbar--hero {
+    flex-wrap: nowrap;
+    gap: 0.35rem;
+    max-width: none;
+    padding: 0.3rem 0.35rem 0.3rem 0.85rem;
+    border-radius: 14px;
+    background: var(--color-surface);
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  }
+
+  .has-bottom-nav[data-page="home"] .searchbar--hero .searchbar__input {
+    font-size: 1rem;
+  }
+
+  .has-bottom-nav[data-page="home"] .searchbar--hero .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+    min-height: 42px;
+    padding: 0;
+    border-radius: 12px;
+  }
+
+  .has-bottom-nav[data-page="home"] main > section {
+    padding: 1.15rem 0;
+  }
+
+  .has-bottom-nav[data-page="home"] main > section:nth-of-type(2) {
+    padding-top: 0.9rem;
+    padding-bottom: 0.25rem;
+  }
+
+  .has-bottom-nav[data-page="home"] main > section:nth-of-type(2) .h2 {
+    margin-bottom: 0.55rem;
+    font-size: 1rem;
+  }
+
+  .has-bottom-nav[data-page="home"] main > section:nth-of-type(2) .text-secondary {
+    display: none;
+  }
+
+  .has-bottom-nav[data-page="home"] .container {
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+
+  .has-bottom-nav[data-page="home"] .section-header--editorial {
+    margin-bottom: 0.7rem;
+  }
+
+  .has-bottom-nav[data-page="home"] .section-heading {
+    gap: 0.55rem;
+  }
+
+  .has-bottom-nav[data-page="home"] .section-heading__logo {
+    width: 38px;
+    height: 38px;
+  }
+
+  .has-bottom-nav[data-page="home"] .section-heading__copy .section-kicker,
+  .has-bottom-nav[data-page="home"] .section-heading__description {
+    display: none;
+  }
+
+  .has-bottom-nav[data-page="home"] .section-heading__copy .h2 {
+    font-size: 1.05rem;
+  }
+
+  .has-bottom-nav[data-page="home"] .section-header--editorial > .btn {
+    min-height: 36px;
+    padding: 0.35rem 0.6rem;
+    font-size: 0.78rem;
+  }
+
+  .has-bottom-nav[data-page="home"] .category-pills-wrapper {
+    gap: 0.45rem;
+    padding: 0.15rem 0 0.45rem;
+    margin: 0;
+    scrollbar-width: none;
+  }
+
+  .has-bottom-nav[data-page="home"] .category-pills-wrapper::-webkit-scrollbar,
+  .has-bottom-nav[data-page="home"] .pdf-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .has-bottom-nav[data-page="home"] .category-pill {
+    min-height: 38px;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+
+  .has-bottom-nav[data-page="home"] .pdf-grid {
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    overflow-y: visible;
+    margin: 0 -1rem;
+    padding: 0.2rem 1rem 0.65rem;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .has-bottom-nav[data-page="home"] .pdf-card {
+    flex: 0 0 min(42vw, 168px);
+    min-height: 0;
+    border-radius: 12px;
+    scroll-snap-align: start;
+  }
+
+  .has-bottom-nav[data-page="home"] .pdf-card__thumb {
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .has-bottom-nav[data-page="home"] .pdf-card__badges,
+  .has-bottom-nav[data-page="home"] .pdf-card__body > .text-muted,
+  .has-bottom-nav[data-page="home"] .pdf-card__meta > span,
+  .has-bottom-nav[data-page="home"] .pdf-card__likes {
+    display: none;
+  }
+
+  .has-bottom-nav[data-page="home"] .pdf-card__body {
+    gap: 0.2rem;
+    padding: 0.55rem 0.6rem;
+  }
+
+  .has-bottom-nav[data-page="home"] .pdf-card__title {
+    font-size: 0.8rem;
+    line-height: 1.3;
+  }
+
+  .has-bottom-nav[data-page="home"] .pdf-card__meta {
+    justify-content: flex-end;
+    margin-top: 0;
+  }
+
+  .has-bottom-nav[data-page="home"] .pdf-card__favorite {
+    min-width: 34px;
+    min-height: 34px;
+  }
+
+  .has-bottom-nav[data-page="home"] main > section:nth-of-type(n + 5),
+  .has-bottom-nav[data-page="home"] .footer {
+    display: none;
+  }
+
+  .has-bottom-nav[data-page="home"] .mobile-bottom-nav {
+    padding-top: 0.4rem;
+    background: color-mix(in srgb, var(--color-surface) 94%, transparent);
+  }
+}

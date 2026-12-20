@@ -131,21 +131,16 @@ function DashboardContent() {
       title="Biblioteca pública"
       pageKey="dashboard"
       topbarRight={
-        <>
-          <div className="searchbar topbar-search">
-            <input
-              type="search"
-              id="dash-search"
-              className="searchbar__input"
-              placeholder="Buscar PDFs…"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-            />
-          </div>
-          <Link href="/upload" className="btn btn--primary btn--sm">
-            + Subir
-          </Link>
-        </>
+        <div className="searchbar topbar-search">
+          <input
+            type="search"
+            id="dash-search"
+            className="searchbar__input"
+            placeholder="Buscar PDFs…"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+          />
+        </div>
       }
     >
       <p id="dash-welcome" className="library-intro text-secondary mb-xl">
