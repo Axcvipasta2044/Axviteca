@@ -45,7 +45,7 @@ function ViewerContent() {
   const [pageNum, setPageNum] = useState(1);
   const [numPages, setNumPages] = useState(0);
   const [scale, setScale] = useState(1.25);
-  const [mobileZoom, setMobileZoom] = useState(1);
+  const [mobileZoom, setMobileZoom] = useState(1.08);
   const [likesCount, setLikesCount] = useState(0);
 
   const [comments, setComments] = useState<Array<{ id: string; author: string; text: string; date: string }>>([]);
