@@ -1679,7 +1679,7 @@ body[data-page="upload"] .category-pill.is-active{box-shadow:0 0 0 3px rgba(37,9
 
 /* ===== DASHBOARD ANDROID POLISH ===== */
 @media (max-width: 719px) {
-  body[data-page="dashboard"] .topbar {
+  .app-layout[data-page="dashboard"] .topbar {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-areas:
@@ -2280,77 +2280,77 @@ html[data-theme="dark"] .pagination__page:hover:not(:disabled):not(.is-active) {
     padding: 0.65rem 0.75rem;
   }
 
-  body[data-page="dashboard"] .topbar__left,
-  body[data-page="dashboard"] .topbar__actions {
+  .app-layout[data-page="dashboard"] .topbar__left,
+  .app-layout[data-page="dashboard"] .topbar__actions {
     width: 100%;
   }
 
-  body[data-page="dashboard"] .topbar__actions {
+  .app-layout[data-page="dashboard"] .topbar__actions {
     flex: none;
     gap: 0.5rem;
   }
 
-  body[data-page="dashboard"] .topbar-search {
+  .app-layout[data-page="dashboard"] .topbar-search {
     flex: 1 1 auto;
     min-width: 0;
     margin: 0;
     order: 0;
   }
 
-  body[data-page="dashboard"] .topbar__actions .btn {
+  .app-layout[data-page="dashboard"] .topbar__actions .btn {
     min-height: 42px;
     padding: 0.45rem 0.8rem;
     transform: none;
   }
 
-  body[data-page="dashboard"] .library-intro,
-  body[data-page="dashboard"] .library-stats,
-  body[data-page="dashboard"] .library-reading-progress {
+  .app-layout[data-page="dashboard"] .library-intro,
+  .app-layout[data-page="dashboard"] .library-stats,
+  .app-layout[data-page="dashboard"] .library-reading-progress {
     display: none;
   }
 
-  body[data-page="dashboard"] .pdf-grid--library {
+  .app-layout[data-page="dashboard"] .pdf-grid--library {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.65rem;
   }
 
-  body[data-page="dashboard"] .pdf-card {
+  .app-layout[data-page="dashboard"] .pdf-card {
     min-height: 0;
   }
 
-  body[data-page="dashboard"] .pdf-card__thumb {
+  .app-layout[data-page="dashboard"] .pdf-card__thumb {
     min-height: 0;
     aspect-ratio: 3 / 4;
   }
 
-  body[data-page="dashboard"] .pdf-card__badges {
+  .app-layout[data-page="dashboard"] .pdf-card__badges {
     display: none;
   }
 
-  body[data-page="dashboard"] .pdf-card__body {
+  .app-layout[data-page="dashboard"] .pdf-card__body {
     padding: 0.55rem;
     gap: 0.35rem;
   }
 
-  body[data-page="dashboard"] .pdf-card__title {
+  .app-layout[data-page="dashboard"] .pdf-card__title {
     font-size: 0.82rem;
   }
 
-  body[data-page="dashboard"] .pdf-card__body > .text-muted {
+  .app-layout[data-page="dashboard"] .pdf-card__body > .text-muted {
     display: none;
   }
 
-  body[data-page="dashboard"] .pdf-card__meta {
+  .app-layout[data-page="dashboard"] .pdf-card__meta {
     justify-content: flex-end;
     gap: 0.25rem;
     margin-top: 0;
   }
 
-  body[data-page="dashboard"] .pdf-card__meta > span {
+  .app-layout[data-page="dashboard"] .pdf-card__meta > span {
     display: none;
   }
 
-  body[data-page="dashboard"] .pdf-card__favorite {
+  .app-layout[data-page="dashboard"] .pdf-card__favorite {
     min-width: 36px;
     min-height: 36px;
   }
