@@ -86,9 +86,9 @@ export function AdminShell({ title, activePage, topbarActions, onRefresh, childr
         <div className="admin-sidebar__header">
           <Link href="/admin" className="admin-sidebar__logo" onClick={() => setMenuOpen(false)}>
             <div className="admin-sidebar__logo-icon">
-              <img src="/assets/icons/logo-smart-aula.svg" alt="Smart Aula" />
+              <img src="/assets/icons/logo-smart-aula.svg" alt="AxcviTeca" />
             </div>
-            <span>Smart Aula</span>
+            <span>AxcviTeca</span>
           </Link>
         </div>
 

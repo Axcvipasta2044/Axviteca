@@ -11,7 +11,7 @@ export default function OfflinePage() {
           <img
             className="offline-logo"
             src="/assets/icons/logo-smart-aula.svg"
-            alt="Smart Aula"
+            alt="AxcviTeca"
             width={72}
             height={72}
           />

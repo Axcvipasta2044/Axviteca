@@ -62,7 +62,7 @@ export function AppShell({ title, topbarRight, children, pageKey }: AppShellProp
     <div className="app-layout has-bottom-nav" data-page={pageKey}>
       <aside className={`sidebar ${sidebarOpen ? 'is-open' : ''}`} aria-label="Menú">
         <Link href="/" className="sidebar__brand" onClick={closeSidebar}>
-          <span className="navbar__logo">SA</span> Smart Aula
+          <span className="navbar__logo">SA</span> AxcviTeca
         </Link>
 
         <nav className="sidebar__nav">

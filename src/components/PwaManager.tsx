@@ -84,10 +84,10 @@ export function PwaManager() {
   };
 
   return (
-    <div className="pwa-install-banner" role="dialog" aria-label="Instalar Smart Aula">
+    <div className="pwa-install-banner" role="dialog" aria-label="Instalar AxcviTeca">
       <div className="pwa-install-banner__body">
         <div className="pwa-install-banner__message">
-          <strong>Instala Smart Aula</strong>
+          <strong>Instala AxcviTeca</strong>
           <span>Agrega esta app a tu pantalla de inicio para acceder rápido.</span>
         </div>
         <div className="pwa-install-banner__actions">

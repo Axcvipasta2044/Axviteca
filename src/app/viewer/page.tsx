@@ -99,7 +99,7 @@ function ViewerContent() {
           return;
         }
         setDocMeta(meta);
-        document.title = `${filterTitle(meta.title)} — Smart Aula`;
+        document.title = `${filterTitle(meta.title)} — AxcviTeca`;
 
         const [cats, count] = await Promise.all([
           SmartDB.getCategories().catch(() => []),
@@ -587,7 +587,7 @@ function ViewerContent() {
             const updated = await SmartDB.updateDocument(documentId, user.id, payload);
             if (updated) {
               setDocMeta(updated);
-              document.title = `${filterTitle(updated.title)} — Smart Aula`;
+              document.title = `${filterTitle(updated.title)} — AxcviTeca`;
             }
             showToast('PDF actualizado');
           }}

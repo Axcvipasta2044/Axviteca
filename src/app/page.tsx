@@ -118,7 +118,7 @@ export default function HomePage() {
                 <h1 className="hero__title">
                   Aprende y comparte.
                   <br />
-                  Smart Aula.
+                  AxcviTeca.
                 </h1>
                 <p className="hero__subtitle">
                   Biblioteca virtual para leer y publicar PDFs sin costo. Explora, busca y estudia desde cualquier dispositivo.
@@ -310,7 +310,7 @@ export default function HomePage() {
           <div className="footer__brand-block">
             <Link href="/" className="footer__brand">
               <span className="navbar__logo">SA</span>
-              <span>Smart Aula</span>
+              <span>AxcviTeca</span>
             </Link>
             <p className="footer__description">
               Biblioteca abierta para estudiantes que quieren leer, compartir y descubrir PDFs educativos desde cualquier dispositivo.
@@ -351,10 +351,10 @@ export default function HomePage() {
             <p className="footer__text">Lectura en navegador y APK</p>
             <p className="footer__text">Favoritos y progreso</p>
           </div>
-          <p className="text-muted text-sm">© 2026 Smart Aula · Biblioteca gratuita</p>
+          <p className="text-muted text-sm">© 2026 AxcviTeca · Biblioteca gratuita</p>
         </div>
         <div className="container footer__bottom">
-          <p>&copy; 2026 Smart Aula. Biblioteca gratuita para aprender y compartir.</p>
+          <p>&copy; 2026 AxcviTeca. Biblioteca gratuita para aprender y compartir.</p>
           <p>Hecho para estudiantes, docentes y comunidades educativas.</p>
         </div>
       </footer>

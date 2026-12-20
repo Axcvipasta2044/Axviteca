@@ -17,7 +17,7 @@ export function Navbar() {
       <div className="navbar__inner">
         <Link href="/" className="navbar__brand">
           <span className="navbar__logo">SA</span>
-          Smart Aula
+          AxcviTeca
         </Link>
 
         <nav className="navbar__nav" aria-label="Principal">

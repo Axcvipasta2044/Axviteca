@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-  <title id="title">Smart Aula</title>
-  <desc id="desc">Libro abierto de Smart Aula</desc>
+  <title id="title">AxcviTeca</title>
+  <desc id="desc">Libro abierto de AxcviTeca</desc>
   <rect width="512" height="512" fill="#2563eb"/>
   <path d="M142 185c0-16 14-28 30-25 34 7 62 20 84 39v194c-25-19-54-31-89-38-14-3-25-16-25-31V185Z" fill="#fff"/>
   <path d="M370 185c0-16-14-28-30-25-34 7-62 20-84 39v194c25-19 54-31 89-38 14-3 25-16 25-31V185Z" fill="#dbeafe"/>

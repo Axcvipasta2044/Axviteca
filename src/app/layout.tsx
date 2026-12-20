@@ -6,15 +6,15 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: {
-    default: 'Smart Aula — Biblioteca Virtual Gratuita',
-    template: '%s — Smart Aula',
+    default: 'AxcviTeca — Biblioteca Virtual Gratuita',
+    template: '%s — AxcviTeca',
   },
-  description: 'Smart Aula — Biblioteca virtual gratuita. Lee y comparte PDFs educativos desde cualquier dispositivo.',
-  applicationName: 'Smart Aula',
+  description: 'AxcviTeca — Biblioteca virtual gratuita. Lee y comparte PDFs educativos desde cualquier dispositivo.',
+  applicationName: 'AxcviTeca',
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
-    title: 'Smart Aula',
+    title: 'AxcviTeca',
     statusBarStyle: 'default',
   },
   icons: {

@@ -130,7 +130,7 @@ function LoginContent() {
     <div className="login-page" data-page="login">
       <div className="login-panel login-panel--form">
         <Link href="/" className="navbar__brand login-brand">
-          <span className="navbar__logo">SA</span> Smart Aula
+          <span className="navbar__logo">SA</span> AxcviTeca
         </Link>
 
         {alert && (
@@ -170,7 +170,7 @@ function LoginContent() {
             <h1>{registerMode ? 'Crear cuenta' : 'Bienvenido de nuevo'}</h1>
             <p className="text-secondary">
               {registerMode
-                ? 'Únete a Smart Aula — es gratis'
+                ? 'Únete a AxcviTeca — es gratis'
                 : 'Inicia sesión para subir y guardar PDFs'}
             </p>
           </div>

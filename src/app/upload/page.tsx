@@ -326,7 +326,7 @@ export default function UploadPage() {
         </div>
 
         <button type="submit" id="upload-submit" className="btn btn--primary btn--lg" disabled={submitting}>
-          {submitting ? statusLabel || 'Subiendo...' : 'Publicar en Smart Aula'}
+          {submitting ? statusLabel || 'Subiendo...' : 'Publicar en AxcviTeca'}
         </button>
       </form>
     </AppShell>

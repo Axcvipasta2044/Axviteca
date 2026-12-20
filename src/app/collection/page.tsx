@@ -37,7 +37,7 @@ function CollectionContent() {
         return;
       }
       setCollection(col);
-      document.title = `${col.name} — Smart Aula`;
+      document.title = `${col.name} — AxcviTeca`;
 
       const fetched = await SmartDB.getCollectionDocuments(id);
       const owner = Boolean(user && user.id === col.user_id);
