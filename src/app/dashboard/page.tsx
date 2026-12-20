@@ -148,7 +148,7 @@ function DashboardContent() {
         </>
       }
     >
-      <p id="dash-welcome" className="text-secondary mb-xl">
+      <p id="dash-welcome" className="library-intro text-secondary mb-xl">
         {user ? (
           displayName ? (
             `¡Bienvenido, ${displayName}! Disfruta de los PDFs.`
@@ -166,7 +166,7 @@ function DashboardContent() {
         )}
       </p>
 
-      <div className="stats-row">
+      <div className="library-stats stats-row">
         <div className="stat-card">
           <div className="stat-card__value">{stats.total}</div>
           <div className="stat-card__label">Documentos</div>
@@ -181,7 +181,7 @@ function DashboardContent() {
         </div>
       </div>
 
-      <section className="mb-xl">
+      <section className="library-reading-progress mb-xl">
         <h2 className="h3 mb-xl">Continuar leyendo</h2>
         {!user ? (
           <p className="text-muted text-sm">
@@ -247,7 +247,10 @@ function DashboardContent() {
         {loading ? (
           <p className="text-muted text-sm">Cargando documentos...</p>
         ) : (
-          <PdfGrid pdfs={visibleDocs} gridClass={showAll ? 'pdf-grid--paged' : undefined} />
+          <PdfGrid
+            pdfs={visibleDocs}
+            gridClass={`pdf-grid--library${showAll ? ' pdf-grid--paged' : ''}`}
+          />
         )}
       </section>
 
